@@ -5,7 +5,7 @@ function Footer() {
     <footer className="bg-gray-50 border-t border-gray-200 mt-auto">
       <div className="w-full px-6 py-10 flex flex-col md:flex-row items-center justify-between gap-6">
         <p className="text-2xl font-bold text-orange-500 tracking-tight">
-          Merkato<span className="text-gray-800">Store</span>
+          Haftom<span className="text-gray-800">Store</span>
         </p>
 
         <nav className="flex gap-6 text-sm text-gray-500">
